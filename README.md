@@ -1,1 +1,1 @@
-![XeXyeon — 초승달이 뜬 보라색 밤하늘 아래 지붕에 앉은 작은 별 캐릭터](assets/profile-banner.png)
+![XeXyeon — 보라색 밤하늘 아래 지붕의 작은 별과 떠다니는 픽셀 유령](assets/profile-banner-ghost.svg)
