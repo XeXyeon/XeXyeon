@@ -1,1 +1,1 @@
-![XeXyeon — 보라색 밤하늘 아래 지붕의 작은 별과 떠다니는 픽셀 유령](assets/profile-banner-ghost.svg)
+![XeXyeon — 달과 별이 뜬 픽셀 도시 위의 블래키](assets/pixel-profile-umbreon.svg)
